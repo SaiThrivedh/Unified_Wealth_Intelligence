@@ -5,6 +5,12 @@ export interface JwtUser {
 
 // USERS
 
+export interface PublicUser {
+  user_id: string;
+  full_name: string;
+  email: string;
+  role: "ADMIN" | "RELATIONSHIP_MANAGER" | "INVESTOR";
+}//returns this user to frontend without password hash
 
 export interface users {
   user_id: string;

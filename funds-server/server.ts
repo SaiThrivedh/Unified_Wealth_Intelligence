@@ -8,7 +8,7 @@ import { verifyService } from "./middleware/authMiddleware";
 dotenv.config();
 
 const app = express();
-const port = 3002;
+const port = 5002;
 
 app.use(cors());
 app.use(express.json());
